@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #2c3e50;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* BUTTON */
+.btn {
+    padding: 12px 25px;
+    background: #3498db;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* SEARCH */
+.search {
+    padding: 10px;
+    width: 250px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 20px;
+    border: none;
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* LOGIN */
+.login-box {
+    width: 300px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box input {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+}

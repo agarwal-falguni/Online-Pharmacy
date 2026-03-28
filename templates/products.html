@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Available Medicines</h2>
+
+<input type="text" id="search" placeholder="Search medicines..." class="search">
+
+<div class="card-container" id="medicineList">
+    {% for med in medicines %}
+    <div class="card">
+        <h3>{{ med.name }}</h3>
+        <p>₹{{ med.price }}</p>
+        <a href="/add/{{ med.id }}"><button>Add to Cart</button></a>
+    </div>
+    {% endfor %}
+</div>
+
+<script>
+document.getElementById("search").addEventListener("keyup", function() {
+    let filter = this.value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let text = card.innerText.toLowerCase();
+        card.style.display = text.includes(filter) ? "" : "none";
+    });
+});
+</script>
+
+{% endblock %}
