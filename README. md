@@ -1,0 +1,46 @@
+# 💊 Online Pharmacy Web Application
+
+A web-based pharmacy system built using Flask that allows users to browse medicines, view details, and simulate a shopping experience.
+
+## 🚀 Features
+- View available medicines
+- Simple and clean UI
+- Multiple pages (Home, Products, Login)
+- Flask routing system
+- Responsive design
+
+## 🛠️ Technologies Used
+- Python (Flask)
+- HTML
+- CSS
+- JavaScript (basic)
+- Git & GitHub
+
+## 📂 Project Structure
+Pharma_proj/
+│── app.py
+│── templates/
+│   ├── index.html
+│   ├── products.html
+│   ├── login.html
+│── static/
+│   ├── style.css
+
+## ▶️ How to Run
+1. Install Flask:
+   pip install flask
+
+2. Run the app:
+   python app.py
+
+3. Open in browser:
+   http://127.0.0.1:5000/
+
+## 📌 Future Improvements
+- Add database (SQLite)
+- User authentication
+- Add to cart functionality
+- Payment integration
+
+## 👩‍💻 Author
+Falguni Agarwal
